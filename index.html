@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wood Date</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <header class="container">
+      <div class="image-container">
+        <img src="img/img1.jpg" alt="" />
+      </div>
+      <div class="hero-content">
+        <h1>WOOD DATE</h1>
+        <nav class="hero-nav" aria-label="Primary navigation">
+          <a href="#reserves">Reservations</a>
+          <a href="#where-are-we">Where are we?</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="reserves" id="reserves">
+        <div class="reservation-heading">
+          <p>How it works</p>
+          <h2>Reservation requests</h2>
+        </div>
+        <p class="reservation-intro">
+          We are gradually opening our booking calendar, and we are adding new
+          available dates to your booking requests every day. To make a request,
+          choose an available date and send us your request. If we have
+          availability, we will send you a confirmation; otherwise, we will keep
+          you on our waiting list. Due to the high volume of requests we receive,
+          we ask for your patience; we will do our best to accommodate you. Thank
+          you for your understanding.
+        </p>
+
+        <div class="reservation-details">
+          <div class="reservation-pricing">
+            <dl class="menu-price">
+              <div>
+                <dt>Menu</dt>
+                <dd>Price £300</dd>
+              </div>
+            </dl>
+            <p>
+              VAT included.<br />
+              Drinks not included.<br />
+              Payment will be made in advance, and<br />
+              for the total number of guests in your reservation.
+            </p>
+          </div>
+
+          <article class="reservation-detail">
+            <h3>Chicken and fish</h3>
+            <p>
+              We do not offer a vegetarian and/or vegan menu. Tasting menu or à
+              la carte service is available for the entire table.
+            </p>
+          </article>
+
+          <article class="reservation-detail">
+            <h3>Diners</h3>
+            <p>
+              Minimum booking for 2 people and a maximum of 6. We recommend
+              children aged 12 and over. We do not accept pets except guide dogs.
+            </p>
+          </article>
+
+          <article class="reservation-detail">
+            <h3>Noon</h3>
+            <p>
+              We only offer lunch service, starting at 12:30/13:00. Closed
+              Mondays and Tuesdays. Closed for holidays from December 24th to
+              January 10th and throughout August.
+            </p>
+          </article>
+        </div>
+
+        <button class="booking-button rounded-lg bg-stone-900 px-5 py-3 text-white hover:bg-stone-700" type="button" aria-haspopup="dialog" aria-controls="reservation-dialog">
+          Send Booking Request
+        </button>
+      </section>
+
+      <section class="where-are-we" id="where-are-we">
+        <p>Where are we?</p>
+        <h2>Location</h2>
+        <figure>
+          <iframe
+            src="https://maps.google.com/maps?q=Ihe%20Street%2C%20Nsukka%2C%20Enugu%20State%2C%20Nigeria&z=15&output=embed"
+            title="Map showing Ihe Street, Nsukka, Enugu State, Nigeria"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+          <figcaption>
+            <address>Ihe Street, Nsukka, Enugu State, Nigeria</address>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="faq" id="faq">
+        <p>Frequently asked questions</p>
+        <h2>FAQs</h2>
+        <details>
+          <summary>How does the reservation process work?</summary>
+          <p>
+            Click Send Booking Request to review the booking conditions and
+            choose a date from the sample availability calendar. The calendar
+            is a demo and is not connected to live bookings.
+          </p>
+        </details>
+        <details>
+          <summary>How can I check the availability of booking dates?</summary>
+          <p>
+            Choose an available date in the booking calendar. The dates shown
+            are sample dates only and do not reflect live availability.
+          </p>
+        </details>
+        <details>
+          <summary>How can I check the status of my reservation?</summary>
+          <p>
+            We will keep you informed about the status of your reservation via
+            the email address you provided. If you have any further questions,
+            you can use the contact form at the bottom of the page to get in
+            touch with us.
+          </p>
+        </details>
+        <details>
+          <summary>
+            Is it possible to offer multiple date options for my reservations?
+          </summary>
+          <p>
+            Yes. Include alternative dates in the message field when you send
+            your booking request through the contact form.
+          </p>
+        </details>
+        <details>
+          <summary>Does the menu price include drinks?</summary>
+          <p>No, drinks are not included.</p>
+        </details>
+        <details>
+          <summary>What is the cancellation policy?</summary>
+          <p>
+            We kindly request that you cancel your reservation at least five
+            days in advance to receive a refund. If you have any further
+            questions, please use the contact form at the bottom of the page.
+          </p>
+        </details>
+      </section>
+
+      <section class="contact" id="contact">
+        <h2>Contact</h2>
+        <form class="contact-form" action="mailto:woodda@gmail.com?subject=Website%20contact%20request" method="post" enctype="text/plain">
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div class="form-field">
+            <label for="reason">Reason for contact</label>
+            <select id="reason" name="reason" required>
+              <option value="" selected disabled>Select an option</option>
+              <option value="visit">In-person Visit</option>
+              <option value="general">General Inquiries</option>
+              <option value="reservation">Reservations</option>
+              <option value="jobs">Job Inquiries</option>
+              <option value="press">Press</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <div class="form-consent">
+            <input type="checkbox" id="consent" name="consent" required />
+            <label for="consent">
+              I accept the <a href="terms.html" target="_blank" rel="noopener noreferrer">conditions</a>
+            </label>
+          </div>
+          <p class="form-note">
+            Submitting opens your email app so you can review and send your request.
+          </p>
+          <button class="contact-submit" type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h2>WOOD DATE</h2>
+          <p>Restaurant in Nsukka, Enugu State.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h3>Explore</h3>
+          <a href="#reserves">Reservations</a>
+          <a href="#where-are-we">Location</a>
+          <a href="#faq">FAQs</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer-contact">
+          <h3>Get in touch</h3>
+          <address>Ihe Street, Nsukka,<br />Enugu State, Nigeria</address>
+          <a href="mailto:woodda@gmail.com">woodda@gmail.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Wood Date. All rights reserved.</p>
+        <a href="terms.html" target="_blank" rel="noopener noreferrer">Terms and Conditions</a>
+        <a href="#contact">Contact us</a>
+      </div>
+    </footer>
+
+    <dialog class="reservation-dialog" id="reservation-dialog" aria-labelledby="reservation-dialog-title">
+      <div class="reservation-dialog-content">
+        <header class="reservation-dialog-header">
+          <h2 id="reservation-dialog-title">Reservation Request</h2>
+          <button class="reservation-dialog-close" type="button" aria-label="Close reservation request">&times;</button>
+        </header>
+
+        <div class="reservation-conditions">
+          <p>
+            Please note that we operate on a booking basis only. If your
+            booking request is confirmed, we will contact you by email within
+            7 days with payment information.
+          </p>
+          <p>
+            If you do not receive confirmation within 7 days of submitting
+            your request, we do not have availability for your chosen date
+            and time. We will add you to our waiting list and contact you if a
+            spot becomes available.
+          </p>
+          <p>
+            To cancel or change your booking, please notify us at least five
+            days before the reserved date. Requests outside this timeframe
+            and no-shows are not eligible for a refund.
+          </p>
+          <p>
+            Reservations are for 2 to 6 guests. Lunch seating starts at 12:30
+            or 13:00. We are closed Mondays and Tuesdays, throughout August,
+            and from December 24 to January 10.
+          </p>
+        </div>
+
+        <div class="reservation-consent">
+          <input type="checkbox" id="reservation-conditions" />
+          <label for="reservation-conditions">
+            I accept the
+            <a href="terms.html" target="_blank" rel="noopener noreferrer">conditions</a>.
+          </label>
+        </div>
+        <button class="reservation-continue" type="button" disabled>
+          Reservation request
+        </button>
+
+        <section class="reservation-calendar" aria-labelledby="calendar-title" hidden>
+          <h3 id="calendar-title">Choose an available date</h3>
+          <p class="calendar-notice">
+            Sample availability only. This calendar is not connected to live bookings.
+          </p>
+          <div class="calendar-controls">
+            <button class="calendar-month-button" type="button" data-calendar-step="-1" aria-label="Previous month">&larr;</button>
+            <h4 class="calendar-month" aria-live="polite"></h4>
+            <button class="calendar-month-button" type="button" data-calendar-step="1" aria-label="Next month">&rarr;</button>
+          </div>
+          <div class="calendar-grid" role="group" aria-label="Reservation availability calendar">
+            <div class="calendar-weekday">Mon</div>
+            <div class="calendar-weekday">Tue</div>
+            <div class="calendar-weekday">Wed</div>
+            <div class="calendar-weekday">Thu</div>
+            <div class="calendar-weekday">Fri</div>
+            <div class="calendar-weekday">Sat</div>
+            <div class="calendar-weekday">Sun</div>
+            <div class="calendar-days"></div>
+          </div>
+          <p class="calendar-selection" aria-live="polite">Select a date to continue.</p>
+        </section>
+      </div>
+    </dialog>
+  </body>
+</html>
