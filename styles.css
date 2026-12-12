@@ -75,7 +75,7 @@ main > section {
 .booking-button {
   grid-column: 2;
   display: inline-flex;
-  justify-self: center;
+  justify-self: start;
   width: min(100%, 18rem);
   min-height: 3.25rem;
   align-items: center;
@@ -92,10 +92,13 @@ main > section {
 }
 
 .reservation-dialog {
+  position: fixed;
+  inset: 0;
   box-sizing: border-box;
   width: min(48rem, calc(100vw - 2rem));
   max-width: none;
-  max-height: min(88vh, 58rem);
+  max-height: min(calc(100dvh - 2rem), 58rem);
+  margin: auto;
   padding: clamp(1.5rem, 5vw, 2.75rem);
   overflow-y: auto;
   border: 0;
